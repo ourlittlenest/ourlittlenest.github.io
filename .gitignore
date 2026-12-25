@@ -1,0 +1,11 @@
+raw/
+music/
+tools/review-cache/
+tools/audio-test/
+*.tmp.mp4
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+tools/look-test.jpg
+tools/profiles-preview.jpg
